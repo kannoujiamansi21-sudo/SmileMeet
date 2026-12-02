@@ -1,0 +1,331 @@
+/* =========================
+   MAIN DASHBOARD
+========================= */
+
+.dashboard {
+  min-height: 100vh;
+  background: #f5f7fb;
+  padding: 30px 50px;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.dashboard-header {
+  max-width: 1100px;
+  margin: 0 auto 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+  color: #4f46e5;
+  margin: 0;
+}
+
+.logout-button {
+  background: white;
+  color: #ef4444;
+  border: 1px solid #ef4444;
+  padding: 9px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.logout-button:hover {
+  background: #ef4444;
+  color: white;
+}
+
+
+/* =========================
+   WELCOME SECTION
+========================= */
+
+.welcome-section {
+  max-width: 1100px;
+  margin: 0 auto 35px;
+}
+
+.welcome-section h2 {
+  margin-bottom: 8px;
+  font-size: 28px;
+  color: #111827;
+}
+
+.welcome-section p {
+  color: #6b7280;
+  margin-top: 0;
+}
+
+
+/* =========================
+   ACTION CARDS
+========================= */
+
+.action-container {
+  max-width: 1100px;
+  margin: 0 auto 45px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.action-card {
+  background: white;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e5e7eb;
+}
+
+.action-card h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.action-card p {
+  color: #6b7280;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.primary-button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.primary-button:hover {
+  background: #4338ca;
+}
+
+.secondary-button {
+  background: #eef2ff;
+  color: #4f46e5;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.secondary-button:hover {
+  background: #e0e7ff;
+}
+
+
+/* =========================
+   JOIN MEETING
+========================= */
+
+.join-input-container {
+  display: flex;
+  gap: 8px;
+}
+
+.meeting-input {
+  flex: 1;
+  padding: 11px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  min-width: 0;
+}
+
+.meeting-input:focus {
+  border-color: #4f46e5;
+}
+
+
+/* =========================
+   SCHEDULED MEETINGS
+========================= */
+
+.meetings-section {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.meetings-section h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+.meetings-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+
+/* =========================
+   MEETING CARD
+========================= */
+
+.meeting-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.meeting-card:hover {
+  transform: translateY(-2px);
+  transition: 0.2s;
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.08);
+}
+
+.meeting-card h3 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  color: #111827;
+}
+
+.meeting-info {
+  color: #6b7280;
+  font-size: 14px;
+  margin: 9px 0;
+}
+
+
+/* =========================
+   MEETING BUTTONS
+========================= */
+
+.meeting-buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+
+.join-button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 9px 14px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.copy-button {
+  background: #eef2ff;
+  color: #4f46e5;
+  border: none;
+  padding: 9px 14px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.delete-button {
+  background: #fee2e2;
+  color: #dc2626;
+  border: none;
+  padding: 9px 14px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.join-button:hover {
+  background: #4338ca;
+}
+
+.copy-button:hover {
+  background: #e0e7ff;
+}
+
+.delete-button:hover {
+  background: #fecaca;
+}
+
+
+/* =========================
+   NO MEETINGS
+========================= */
+
+.no-meetings {
+  background: white;
+  border: 1px dashed #d1d5db;
+  border-radius: 12px;
+  padding: 35px;
+  text-align: center;
+  color: #6b7280;
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 800px) {
+
+  .dashboard {
+    padding: 25px 20px;
+  }
+
+  .action-container {
+    grid-template-columns: 1fr;
+  }
+
+  .meetings-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-header {
+    margin-bottom: 25px;
+  }
+
+  .welcome-section h2 {
+    font-size: 23px;
+  }
+
+}
+
+@media (max-width: 500px) {
+
+  .dashboard-header {
+    align-items: flex-start;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .logout-button {
+    padding: 7px 12px;
+  }
+
+  .join-input-container {
+    flex-direction: column;
+  }
+
+  .meeting-input {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+}
